@@ -27,7 +27,7 @@ def get_browser_config() -> BrowserConfig:
 def get_llm_strategy() -> LLMExtractionStrategy:
     """Configure la stratégie d'extraction par LLM"""
     return LLMExtractionStrategy(
-        provider="groq/deepseek-r1-distill-llama-70b",  # Fournisseur du modèle LLM
+        provider="groq/openai/qwen/qwen3-32b",  # Fournisseur du modèle LLM
         api_token=os.getenv("GROQ_API_KEY"),  # Token d'API pour l'authentification
         schema=SalleDeSport.model_json_schema(),  # Schéma JSON du modèle de données
         extraction_type="schema",  # Type d'extraction à effectuer
